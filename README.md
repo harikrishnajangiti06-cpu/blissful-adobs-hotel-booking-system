@@ -1,20 +1,38 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Blissful Abodes - Hotel Booking System
 
-# Run and deploy your AI Studio app
+A hotel booking website where you can explore residences, view suites in 3D and plan a stay.
 
-This contains everything you need to run your app locally.
+**Live website:** https://blissful-adobs-hotel-booking-system.vercel.app/
 
-View your app in AI Studio: https://ai.studio/apps/1a81a775-f91c-4a0a-a41d-aa6b8565b0bd
+## Features
 
-## Run Locally
+- Search by destination, dates and number of guests
+- Browse Coastal, Sanctuary, Alpine and Overwater stays
+- Interactive 3D suite views
+- Wishlist, account and booking screens
+- Admin page
 
-**Prerequisites:**  Node.js
+## Screenshots
 
+![Screenshot 1](images/Screenshot%202026-12-23%20153915.png)
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+![Screenshot 2](images/Screenshot%202026-12-23%20153949.png)
+
+![Screenshot 3](images/Screenshot%202026-12-23%20154018.png)
+
+## Built With
+
+- React
+- TypeScript
+- Vite
+- Vercel (hosting)
+
+## Run on Your Computer
+
+1. Install Node.js
+2. Run `npm install`
+3. Run `npm run dev`
+
+## License
+
+MIT License

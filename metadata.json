@@ -1,0 +1,6 @@
+{
+  "name": "Blissful Abodes",
+  "description": "A luxury 3D hotel booking demonstration prototype featuring interactive 3D room previews, 360-degree room tours, curated residences, demo reservations, wishlist, reviews, and an admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
